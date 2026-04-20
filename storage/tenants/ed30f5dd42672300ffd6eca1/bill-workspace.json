@@ -1,0 +1,56 @@
+{
+  "documents": [
+    {
+      "id": "bill-42845f5c-8c47-41e8-8c23-12e18196d5aa",
+      "scannedAt": "2026-04-19T21:49:42.242Z",
+      "fileName": "Manoj Kumar Shukla.pdf",
+      "mimeType": "application/pdf",
+      "documentType": "invoice",
+      "vendorName": "AP NETWORK SOLUTIONS",
+      "invoiceNumber": "252602303",
+      "invoiceDate": "2026-01-01",
+      "dueDate": "2026-01-15",
+      "currency": "INR",
+      "subtotal": 6500,
+      "taxAmount": 0,
+      "cgstAmount": 0,
+      "sgstAmount": 0,
+      "igstAmount": 0,
+      "totalAmount": 6500,
+      "paymentMethod": "",
+      "gstin": "",
+      "category": "Internet Services",
+      "notes": "1. For billing information call between 09:00 to 20:00 at tel. 9953860261 or 9953546722. 2. Installation charges are non refundable. 3. Price subjected to change without notice.",
+      "confidence": 0.9,
+      "lineItems": [
+        {
+          "description": "Services & Support Charges - Package_50_Mbps@6500 (From 01-01-2026 to 31-12-2026)",
+          "quantity": 1,
+          "unitPrice": 6500,
+          "amount": 6500,
+          "taxRate": 0,
+          "taxAmount": 0,
+          "category": "Internet Services"
+        }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn-bill-42845f5c-8c47-41e8-8c23-12e18196d5aa-0-155b6b22-3ded-44e0-aee2-91e80ad6cf88",
+      "documentId": "bill-42845f5c-8c47-41e8-8c23-12e18196d5aa",
+      "invoiceDate": "2026-01-01",
+      "vendorName": "AP NETWORK SOLUTIONS",
+      "invoiceNumber": "252602303",
+      "description": "Services & Support Charges - Package_50_Mbps@6500 (From 01-01-2026 to 31-12-2026)",
+      "category": "Internet Services",
+      "quantity": 1,
+      "unitPrice": 6500,
+      "baseAmount": 6500,
+      "taxAmount": 0,
+      "grossAmount": 6500,
+      "gstin": "",
+      "paymentMethod": ""
+    }
+  ]
+}

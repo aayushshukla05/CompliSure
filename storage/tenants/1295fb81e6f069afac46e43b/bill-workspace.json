@@ -1,0 +1,156 @@
+{
+  "documents": [
+    {
+      "id": "bill-60cefd34-ac20-4445-827a-ca694dd36ff9",
+      "scannedAt": "2026-04-19T07:16:40.376Z",
+      "fileName": "Screenshot 2026-04-19 at 12.46.09 PM.png",
+      "mimeType": "image/png",
+      "documentType": "invoice",
+      "vendorName": "Unknown vendor",
+      "invoiceNumber": "012455",
+      "invoiceDate": "2012-12-28",
+      "dueDate": "",
+      "currency": "AUD",
+      "subtotal": 136.5,
+      "taxAmount": 13.65,
+      "cgstAmount": 0,
+      "sgstAmount": 0,
+      "igstAmount": 0,
+      "totalAmount": 150.15,
+      "paymentMethod": "",
+      "gstin": "",
+      "category": "General expense",
+      "notes": "",
+      "confidence": 0.9,
+      "lineItems": [
+        {
+          "description": "Class I Appliance Test",
+          "quantity": 8,
+          "unitPrice": 5,
+          "amount": 40,
+          "taxRate": 10,
+          "taxAmount": 4,
+          "category": "General expense"
+        },
+        {
+          "description": "Class II Appliance Test",
+          "quantity": 7,
+          "unitPrice": 5.5,
+          "amount": 38.5,
+          "taxRate": 10,
+          "taxAmount": 3.85,
+          "category": "General expense"
+        },
+        {
+          "description": "Extension Lead Test",
+          "quantity": 6,
+          "unitPrice": 5,
+          "amount": 30,
+          "taxRate": 10,
+          "taxAmount": 3,
+          "category": "General expense"
+        },
+        {
+          "description": "Power Board Test",
+          "quantity": 3,
+          "unitPrice": 6,
+          "amount": 18,
+          "taxRate": 10,
+          "taxAmount": 1.8,
+          "category": "General expense"
+        },
+        {
+          "description": "RCD Test",
+          "quantity": 1,
+          "unitPrice": 10,
+          "amount": 10,
+          "taxRate": 10,
+          "taxAmount": 1,
+          "category": "General expense"
+        }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn-bill-60cefd34-ac20-4445-827a-ca694dd36ff9-0-13acd08d-cf54-4f4f-8f7a-7f8633a541c3",
+      "documentId": "bill-60cefd34-ac20-4445-827a-ca694dd36ff9",
+      "invoiceDate": "2012-12-28",
+      "vendorName": "Unknown vendor",
+      "invoiceNumber": "012455",
+      "description": "Class I Appliance Test",
+      "category": "General expense",
+      "quantity": 8,
+      "unitPrice": 5,
+      "baseAmount": 40,
+      "taxAmount": 4,
+      "grossAmount": 44,
+      "gstin": "",
+      "paymentMethod": ""
+    },
+    {
+      "id": "txn-bill-60cefd34-ac20-4445-827a-ca694dd36ff9-1-5b42c444-4bd6-4d4e-a71e-8331100a9c14",
+      "documentId": "bill-60cefd34-ac20-4445-827a-ca694dd36ff9",
+      "invoiceDate": "2012-12-28",
+      "vendorName": "Unknown vendor",
+      "invoiceNumber": "012455",
+      "description": "Class II Appliance Test",
+      "category": "General expense",
+      "quantity": 7,
+      "unitPrice": 5.5,
+      "baseAmount": 38.5,
+      "taxAmount": 3.85,
+      "grossAmount": 42.35,
+      "gstin": "",
+      "paymentMethod": ""
+    },
+    {
+      "id": "txn-bill-60cefd34-ac20-4445-827a-ca694dd36ff9-2-b09f068a-4acd-4248-a59b-cd32eb23b50a",
+      "documentId": "bill-60cefd34-ac20-4445-827a-ca694dd36ff9",
+      "invoiceDate": "2012-12-28",
+      "vendorName": "Unknown vendor",
+      "invoiceNumber": "012455",
+      "description": "Extension Lead Test",
+      "category": "General expense",
+      "quantity": 6,
+      "unitPrice": 5,
+      "baseAmount": 30,
+      "taxAmount": 3,
+      "grossAmount": 33,
+      "gstin": "",
+      "paymentMethod": ""
+    },
+    {
+      "id": "txn-bill-60cefd34-ac20-4445-827a-ca694dd36ff9-3-40253da9-f560-4a85-9541-86418f283b4a",
+      "documentId": "bill-60cefd34-ac20-4445-827a-ca694dd36ff9",
+      "invoiceDate": "2012-12-28",
+      "vendorName": "Unknown vendor",
+      "invoiceNumber": "012455",
+      "description": "Power Board Test",
+      "category": "General expense",
+      "quantity": 3,
+      "unitPrice": 6,
+      "baseAmount": 18,
+      "taxAmount": 1.8,
+      "grossAmount": 19.8,
+      "gstin": "",
+      "paymentMethod": ""
+    },
+    {
+      "id": "txn-bill-60cefd34-ac20-4445-827a-ca694dd36ff9-4-62f4c981-2e70-47b2-97c9-5251ea36dcf7",
+      "documentId": "bill-60cefd34-ac20-4445-827a-ca694dd36ff9",
+      "invoiceDate": "2012-12-28",
+      "vendorName": "Unknown vendor",
+      "invoiceNumber": "012455",
+      "description": "RCD Test",
+      "category": "General expense",
+      "quantity": 1,
+      "unitPrice": 10,
+      "baseAmount": 10,
+      "taxAmount": 1,
+      "grossAmount": 11,
+      "gstin": "",
+      "paymentMethod": ""
+    }
+  ]
+}
